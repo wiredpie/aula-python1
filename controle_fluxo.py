@@ -1,18 +1,18 @@
 # 1- Atividade de controle de temperatura com if / else 
 
 
-#temperatura = int(input("Qual a temperatura da máquina agora em graus Celsius? "))
+temperatura = int(input("Qual a temperatura da máquina agora em graus Celsius? "))
 
-#if temperatura >= 85:
-#    print("ALERTA: temperatura elevada!")
-#elif temperatura > 75:
-#    print("Temperatura acima do normal.")
-#elif temperatura >= 70:
-#    print("Temperatura normal.") 
-#elif temperatura <= 60:
-#    print("Temperatura abaixo do normal.")
-#else:
-#    print("Valor fora do escopo de análise de temperatura.")
+if temperatura >= 85:
+    print("ALERTA: temperatura elevada!")
+elif temperatura > 75:
+    print("Temperatura acima do normal.")
+elif temperatura >= 70:
+    print("Temperatura normal.") 
+elif temperatura <= 60:
+    print("Temperatura abaixo do normal.")
+else:
+    print("Valor fora do escopo de análise de temperatura.")
 
 
 
@@ -20,13 +20,13 @@
 # 2- Atividade de monitoramento contínuo com while 
 
 
-#temperatura = int(input("Insira temperatura de início da máquina: ")) 
+temperatura = int(input("Insira temperatura de início da máquina: ")) 
 
-#while temperatura < 80:
-#    print("Monitorando equipamento...")
-#    temperatura = temperatura + 5
-#if temperatura >= 80:
-#    print("ALERTA: temperatura elevada!")
+while temperatura < 80:
+    print("Monitorando equipamento...")
+    temperatura = temperatura + 5
+if temperatura >= 80:
+    print("ALERTA: temperatura elevada!")
 
 
 
@@ -34,11 +34,11 @@
 # 3- Atividade de verificação de sensores com for 
 
 
-#sensores = ["Sensor 01", "Sensor 02", "Sensor 03", "Sensor 04"]
-#sensores.extend(["Sensor 05", "Sensor 06", "Sensor 07"])  # sensores extras do "desafio"
+sensores = ["Sensor 01", "Sensor 02", "Sensor 03", "Sensor 04"]
+sensores.extend(["Sensor 05", "Sensor 06", "Sensor 07"])  # sensores extras do "desafio"
 
-#for sensor in sensores:
-#    print("Verificando " + sensor) 
+for sensor in sensores:
+    print("Verificando " + sensor) 
 
 
 
