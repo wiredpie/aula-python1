@@ -14,5 +14,5 @@ pessoa["profissao"] = "Operadora de Data Center"
 
 
 # Exibindo saída com das chaves desejadas 
-print(pessoa["nome"] + pessoa["profissao"])
+print(pessoa["nome"] + " " + pessoa["profissao"])
 
