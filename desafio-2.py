@@ -26,4 +26,5 @@ Pretensão salarial: R${pretensao}
 
 -------------------------------
 
-Obrigado, {nome}! Em breve entraremos em contato.""")
+Obrigado, {nome}! Em breve entraremos em contato.
+""")
