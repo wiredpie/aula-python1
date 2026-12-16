@@ -3,7 +3,7 @@
 
 temperatura = int(input("Qual a temperatura da máquina agora em graus Celsius? "))
 
-if temperatura >= 85:
+if temperatura >= 80:
     print("ALERTA: temperatura elevada!")
 elif temperatura > 75:
     print("Temperatura acima do normal.")
